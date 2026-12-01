@@ -83,11 +83,11 @@ Each row is one case study and each tile one analyst, coloured by the conclusion
 | Case study | Reproduction | Robustness | Replication |
 |:----|:----------|:---------|:----------|
 | Housing | never attempted, although the data and code are public | 3 of the 5 analysts for the claim, 2 neither way | a new preregistered experiment with 3,050 housing authorities found no significant gap |
-| Europeanisation | two attempts from the original materials, neither successful | all 5 for the claim | on later Eurobarometer waves, judged not successful |
+| Europeanisation | two attempts, neither successful | all 5 for the claim | on later Eurobarometer waves, judged not successful |
 :::
 
 ::: {.fragment .small}
-Read across the rows. The Europeanisation claim, upheld by every analyst, could be neither reproduced nor replicated, while the Housing claim, upheld by three of its five analysts, did not replicate in a new experiment.
+Read across the rows. The Europeanisation claim, upheld by every analyst, was neither reproduced nor replicated in SCORE, while the Housing claim, upheld by three of its five analysts, did not replicate in a new experiment.
 :::
 
 ::: {.src}
@@ -95,5 +95,5 @@ The page SCORE on the workshop's website, from the facts file of each case study
 :::
 
 ::: notes
-This is the whole record across the three Rs. In the reproduction column, the Housing reproduction was never attempted although everything needed for it was public, and both attempts on the Europeanisation paper failed. [advance] Read across the rows, the Europeanisation claim, upheld by every one of its analysts, could be neither reproduced from its original materials nor replicated on later waves of its survey, while the Housing claim, upheld by three of its five analysts, did not replicate in a new preregistered experiment with 3,050 housing authorities. Two case studies are far too few for a conclusion about the literature, but they show, one case at a time, why the workshop keeps the three questions apart.
+This is the whole record across the three Rs. In the reproduction column, the Housing reproduction was never attempted although everything needed for it was public, and both attempts on the Europeanisation paper failed. [advance] Read across the rows, the Europeanisation claim, upheld by every one of its analysts, was reproduced by neither attempt of SCORE and was not replicated on later waves of its survey, while the Housing claim, upheld by three of its five analysts, did not replicate in a new preregistered experiment with 3,050 housing authorities. Two case studies are far too few for a conclusion about the literature, but they show, one case at a time, why the workshop keeps the three questions apart.
 :::
